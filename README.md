@@ -1,13 +1,11 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="AI engineer at work: understanding, observing, web search, reading source, planning, RAG design, prompt engineering, prototyping, editing, tools, model routing, evals, debugging, shipping — Abdulkarim Shaikh" src="./assets/hero-light.svg" width="100%">
+  <img alt="AI engineer at work: understanding, observing, web search, reading source, planning, RAG design, prompt engineering, prototyping, editing, tools, model routing, evals, debugging, shipping — Abdulkarim" src="./assets/hero-light.svg" width="100%">
 </picture>
 </div>
 
 <br>
-
-# Hi, I'm AbdulKarim 👋
 
 **AI & Python Developer building AI automation and applied AI systems.**
 I turn real-world workflows into working AI solutions, from the model call to the API to deployment.
